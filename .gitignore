@@ -1,0 +1,48 @@
+# Environment variables
+.env.automation
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Generated files
+src/blogs/global/*.mdx
+.global_news/
+
+# Credentials (NEVER COMMIT)
+*token*
+*secret*
+*key*
+*password*
+
+# Build artifacts
+dist/
+build/
